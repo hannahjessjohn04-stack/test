@@ -1,0 +1,1 @@
+A 2024 synthesis of coastal gauge and satellite observations indicates continued acceleration in mean sea-level rise, with thermal expansion and land-ice contribution jointly amplifying baseline flood risk. The study concludes that persistent high emissions materially increase long-horizon adaptation costs for port cities and low-lying infrastructure.
