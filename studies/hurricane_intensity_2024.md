@@ -1,0 +1,1 @@
+A late-2024 tropical cyclone assessment identifies a higher probability of rapid intensification events in warmer ocean basins, with stronger precipitation signatures and elevated compound-risk potential near coastlines. The study links enhanced storm energetics to warmer sea-surface conditions and moisture availability under continued warming.

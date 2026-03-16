@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+figures/*.png
+data/*.csv
+reports/*.md
+!reports/.gitkeep
+!data/.gitkeep
+!figures/.gitkeep

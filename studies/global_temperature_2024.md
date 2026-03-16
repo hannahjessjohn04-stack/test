@@ -1,0 +1,1 @@
+A 2024 temperature attribution study reports that industrial-era greenhouse gas accumulation remains the dominant explanatory factor for observed global surface warming anomalies. The analysis finds that short-term natural variability affects year-to-year deviations but does not explain the multi-decade warming trajectory.
